@@ -49,7 +49,7 @@ jobs:
         uses: DeterminateSystems/nix-installer-action@main
 
       - name: Configure Cachix binary cache
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: ${{ secrets.CACHIX_CACHE_NAME }}
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
